@@ -1,3 +1,15 @@
+## 关于废才俱乐部
+
+我平时会在 B 站和 YouTube 分享 AI 视频制作、Agent 和各种 AI 工作流的实战教程。每期教程的资源包、完整工作流和会员社群都在废才俱乐部。
+
+如果这个项目对你有帮助，欢迎给它点个 Star。如果使用过程中遇到什么问题，或者你有更好的制作思路，也欢迎在 GitHub 提 Issue，大家一起交流。
+
+[进入废才俱乐部](https://www.feicaiclub.cn) · [B 站教程](https://space.bilibili.com/3546566589679687) · [YouTube](https://www.youtube.com/@feicaiclub)
+
+<a href="https://www.feicaiclub.cn"><img src="https://raw.githubusercontent.com/feicaiclub/knowledge-easy/72b9b5bc71a460aaef7dc2fbbe55b0d1d0ca703f/assets/readme/feicai-club.jpg" width="100%" alt="废才俱乐部 · AI Builder 实战社区，点击进入官网"></a>
+
+---
+
 # AI Avatar · 数字人口播制作 Skill
 
 **简体中文** · [English](README.en.md)　｜　[安装](#安装) · [做第一条口播](#做第一条口播) · [模型接入](#模型接入)
@@ -167,16 +179,6 @@ python3 "$SKILL_DIR/scripts/edit.py" finish picture-lock.mp4 seed-dry.wav final.
 | [editing.md](skills/ai-avatar/references/editing.md) | 如何找剪点、衔接动作、调整口播节奏和检查音画同步 |
 | [inputs.py](skills/ai-avatar/scripts/inputs.py) | 校对分段台词、组装提示词、查询 Higgsfield 音色和核对生成任务回执 |
 | [edit.py](skills/ai-avatar/scripts/edit.py) | 按帧提取参考图、拼接原片、替换音轨并验证画面 |
-
-## 关于废才俱乐部
-
-我平时会在 B 站和 YouTube 分享 AI 视频制作、Agent 和各种 AI 工作流的实战教程。每期教程的资源包、完整工作流和会员社群都在废才俱乐部。
-
-如果这个项目对你有帮助，欢迎给它点个 Star。如果使用过程中遇到什么问题，或者你有更好的制作思路，也欢迎在 GitHub 提 Issue，大家一起交流。
-
-[进入废才俱乐部](https://www.feicaiclub.cn) · [B 站教程](https://space.bilibili.com/3546566589679687) · [YouTube](https://www.youtube.com/@feicaiclub)
-
-<a href="https://www.feicaiclub.cn"><img src="https://raw.githubusercontent.com/feicaiclub/knowledge-easy/72b9b5bc71a460aaef7dc2fbbe55b0d1d0ca703f/assets/readme/feicai-club.jpg" width="100%" alt="废才俱乐部 · AI Builder 实战社区，点击进入官网"></a>
 
 ## 许可与配图
 

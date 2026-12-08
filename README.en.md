@@ -1,3 +1,15 @@
+## About Feicai Club
+
+I share hands-on tutorials on AI video production, agents, and AI workflows on Bilibili and YouTube. The project files, complete workflows, and member community are available through Feicai Club.
+
+If you find this project useful, feel free to give it a star. If you run into a problem or have a better way to make these videos, open an issue on GitHub. I'd love to hear about it.
+
+[Visit Feicai Club](https://www.feicaiclub.cn) · [Bilibili tutorials](https://space.bilibili.com/3546566589679687) · [YouTube](https://www.youtube.com/@feicaiclub)
+
+<a href="https://www.feicaiclub.cn"><img src="https://raw.githubusercontent.com/feicaiclub/knowledge-easy/72b9b5bc71a460aaef7dc2fbbe55b0d1d0ca703f/assets/readme/feicai-club.jpg" width="100%" alt="Feicai Club (废才俱乐部) · Visit the community for AI builders"></a>
+
+---
+
 # AI Avatar · A skill for AI talking-head videos
 
 [简体中文](README.md) · **English**　|　[Install](#install) · [Make your first clip](#make-your-first-clip) · [Model access](#model-access)
@@ -167,16 +179,6 @@ If the entire voice track is 50 ms late, for example, append `--advance-ms 50` t
 | [editing.md](skills/ai-avatar/references/editing.md) | How to choose cuts, match gestures, adjust pacing, and check audio-video sync |
 | [inputs.py](skills/ai-avatar/scripts/inputs.py) | Check dialogue splits, assemble prompts, look up Higgsfield voices, and verify generation job receipts |
 | [edit.py](skills/ai-avatar/scripts/edit.py) | Extract reference frames, join takes, replace the soundtrack, and verify the picture |
-
-## About Feicai Club
-
-I share hands-on tutorials on AI video production, agents, and AI workflows on Bilibili and YouTube. The project files, complete workflows, and member community are available through Feicai Club.
-
-If you find this project useful, feel free to give it a star. If you run into a problem or have a better way to make these videos, open an issue on GitHub. I'd love to hear about it.
-
-[Visit Feicai Club](https://www.feicaiclub.cn) · [Bilibili tutorials](https://space.bilibili.com/3546566589679687) · [YouTube](https://www.youtube.com/@feicaiclub)
-
-<a href="https://www.feicaiclub.cn"><img src="https://raw.githubusercontent.com/feicaiclub/knowledge-easy/72b9b5bc71a460aaef7dc2fbbe55b0d1d0ca703f/assets/readme/feicai-club.jpg" width="100%" alt="Feicai Club (废才俱乐部) · Visit the community for AI builders"></a>
 
 ## License and artwork
 
